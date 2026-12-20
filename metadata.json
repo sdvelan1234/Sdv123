@@ -1,0 +1,11 @@
+{
+  "name": "தேடல்",
+  "description": "இது தமிழில் தேடும் செயலி, இதை உருவாக்க நான் மிகவும் கடினமாக முயற்சி செய்துள்ளேன். இதில் குறைகள் இருந்தால் அதை அடுத்த முறை சரிசெய்து விடுவேன் ",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
